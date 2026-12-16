@@ -1,0 +1,15 @@
+{
+  "name": "Combat & Gore FX",
+  "version": "1.0.1",
+  "manifest_version": 1,
+  "author": "Custom",
+  "description": "Оружие на токене, анимация выстрела/мили и спрайты крови/кровотечения",
+  "icon": "https://em-content.zobj.net/source/google/387/crossed-swords_2694-fe0f.png",
+  "action": {
+    "title": "Combat FX",
+    "icon": "https://em-content.zobj.net/source/google/387/crossed-swords_2694-fe0f.png",
+    "popover": "./index.html",
+    "height": 640,
+    "width": 380
+  }
+}
