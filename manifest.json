@@ -1,0 +1,14 @@
+{
+  "name": "MCNP Combat Effects",
+  "version": "0.1.0",
+  "manifest_version": 1,
+  "author": "MCNP",
+  "description": "Оружие, боевые анимации и эффекты ранений для MCNP.",
+  "action": {
+    "title": "Combat Effects",
+    "icon": "https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/icons/icon.svg",
+    "popover": "https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/index.html",
+    "width": 440,
+    "height": 760
+  }
+}

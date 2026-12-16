@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MCNP Combat Effects</title>
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="kicker">MELAN CHOLE: NUMQUAM PAX</p>
+      <h1>Combat Effects</h1>
+      <p class="muted">Оружие · атаки · ранения</p>
+    </header>
+
+    <section class="card">
+      <h2>Выбор персонажей</h2>
+      <p id="status" class="status">Подключение к Owlbear Rodeo…</p>
+      <div class="grid2">
+        <button id="setAttacker">Назначить атакующего</button>
+        <button id="setTarget" class="alt">Назначить цель</button>
+      </div>
+      <p id="attackerLabel" class="muted small">Атакующий: не выбран</p>
+      <p id="targetLabel" class="muted small">Цель: не выбрана</p>
+      <button id="refresh" class="ghost">Обновить выбор</button>
+    </section>
+
+    <section class="card">
+      <h2>Оружие на токене</h2>
+      <label>Спрайт оружия (PNG/WebP с прозрачностью)
+        <input id="weaponFile" type="file" accept="image/png,image/webp,image/gif,image/jpeg">
+      </label>
+      <div class="grid2">
+        <label>Масштаб
+          <input id="weaponScale" type="number" min="0.1" max="4" step="0.1" value="0.7">
+        </label>
+        <label>Поворот, °
+          <input id="weaponRotation" type="number" min="-360" max="360" step="1" value="0">
+        </label>
+      </div>
+      <div class="grid2">
+        <label>Смещение X
+          <input id="weaponX" type="number" step="1" value="0">
+        </label>
+        <label>Смещение Y
+          <input id="weaponY" type="number" step="1" value="0">
+        </label>
+      </div>
+      <button id="attachWeapon">Прикрепить оружие к выбранному токену</button>
+      <button id="removeWeapon" class="ghost">Убрать оружие с выбранного токена</button>
+    </section>
+
+    <section class="card">
+      <h2>Стрельба и рукопашная</h2>
+      <label>Спрайт снаряда / удара
+        <input id="attackFile" type="file" accept="image/png,image/webp,image/gif,image/jpeg">
+      </label>
+      <div class="grid2">
+        <label>Размер эффекта
+          <input id="attackScale" type="number" min="0.1" max="4" step="0.1" value="0.45">
+        </label>
+        <label>Длительность, мс
+          <input id="attackDuration" type="number" min="100" max="5000" step="50" value="650">
+        </label>
+      </div>
+      <div class="grid2">
+        <button id="shoot">Выстрел</button>
+        <button id="melee" class="alt">Удар в рукопашной</button>
+      </div>
+      <p class="muted small">Сначала назначь атакующего и цель, затем запускай эффект. Для выстрела спрайт движется к цели; для рукопашной — короткая анимация удара рядом с целью.</p>
+    </section>
+
+    <section class="card">
+      <h2>Кровь и кровотечение</h2>
+      <label>Спрайт крови
+        <input id="bloodFile" type="file" accept="image/png,image/webp,image/gif,image/jpeg">
+      </label>
+      <div class="grid2">
+        <label>Размер
+          <input id="bloodScale" type="number" min="0.1" max="4" step="0.1" value="0.7">
+        </label>
+        <label>Интервал капель, мс
+          <input id="bleedInterval" type="number" min="250" max="10000" step="250" value="1800">
+        </label>
+      </div>
+      <div class="grid2">
+        <button id="wound">Эффект ранения</button>
+        <button id="startBleed" class="alt">Начать кровотечение</button>
+      </div>
+      <button id="stopBleed" class="ghost">Остановить кровотечение</button>
+      <p class="muted small">Кровь — визуальный эффект, не меняет игровые HP/состояния. Кровотечение создаёт повторяющиеся следы до остановки.</p>
+    </section>
+
+    <footer>MCNP Combat Effects · prototype 0.1.0</footer>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
