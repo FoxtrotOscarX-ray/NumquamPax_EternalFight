@@ -6,10 +6,8 @@
   "description": "Оружие, боевые анимации и эффекты ранений для MCNP.",
   "action": {
     "title": "Combat Effects",
-    "icon": "https://FoxtrotOscarX-ray.github.io/NumquamPax_EternalFight
-/icons/icon.svg",
-    "popover": "https://YOUR-USERNAME.github.io/NumquamPax_EternalFight
-/index.html",
+    "icon": "https://FoxtrotOscarX-ray.github.io/NumquamPax_EternalFight/icons/icon.svg",
+    "popover": "https://YOUR-USERNAME.github.io/NumquamPax_EternalFight/index.html",
     "width": 440,
     "height": 760
   }
