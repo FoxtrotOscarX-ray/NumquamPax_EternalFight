@@ -1,0 +1,15 @@
+{
+  "name": "Combat & Gore FX",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "author": "Custom",
+  "description": "Оружие на токене, анимация выстрела/мили и спрайты крови/кровотечения",
+  "icon": "/icon.svg",
+  "action": {
+    "title": "Combat FX",
+    "icon": "/icon.svg",
+    "popover": "/",
+    "height": 640,
+    "width": 380
+  }
+}
